@@ -9,6 +9,6 @@ This project is aimed to recognize gestures in the real world. Using sensors, co
 ## Index
 | **S. No** | **Title**                                                                      | **Link**                |
 |-----------|--------------------------------------------------------------------------------|-------------------------|
-| **1**     | **Basic Requirements**                                                         | [Block 1](home/block1) |
-| **2**     | **Model**                                                                      | [Block 2](home/block2) |
-| **3**     | **Visualization**                                                              | [Block 3](home/block3) |
+| **1**     | **Basic Requirements**                                                         | [Block 1](block1) |
+| **2**     | **Model**                                                                      | [Block 2](block2) |
+| **3**     | **Visualization**                                                              | [Block 3](block3) |
