@@ -15,7 +15,7 @@ The frames were converted to grayscale so that the model was not biased toward t
 The frames were normalized using StandardScaler for input.
 
 ## Model architecture
-![Model Summary](resources/model architecture.png)
+![Model Summary](https://github.com/ikathuria/DepthGestureRecogniton/blob/452b6557d3579ed7076210c3a7dd2af1eba286ac/resources/model%20architecture.png)
 
 ## Training
 The model was trained on NVIDIA 1650ti 4GB GPU for 10 epochs with a batch size of 32.  
@@ -56,5 +56,5 @@ For real-time demo run `python visualization.py`.
 
 * #### Processing.
 The model detects the key points through the given input. It uses open3d to connect through the key points. It makes a mesh with a width of 1mm through the connected key points. This forms a 3d model which highlights the key points.  
-![Hand gesture with 2 fingers](resources/2.jpeg)  
-![Hand gesture with 5 fingers](resources/5.jpeg)
+![Hand gesture with 2 fingers](https://github.com/ikathuria/DepthGestureRecogniton/blob/main/resources/2.jpeg)  
+![Hand gesture with 5 fingers](https://github.com/ikathuria/DepthGestureRecogniton/blob/main/resources/5.jpeg)
